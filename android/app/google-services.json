@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "325109315738",
+    "project_id": "skindetectionapp-f93e5",
+    "storage_bucket": "skindetectionapp-f93e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325109315738:android:3881fda1e8b5dae4568723",
+        "android_client_info": {
+          "package_name": "com.example.skindetect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLR5PamjzhlvaqZCMjKMT-YJ_VzMD3ltw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
